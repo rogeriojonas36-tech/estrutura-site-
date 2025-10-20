@@ -7,7 +7,37 @@ header{
     background-color: black;
     color:aliceblue;
     padding: 10px 0;
-    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+h1{
+    margin:10;
+    text-aling:center;
+}
+   .logo{
+    row-gap: 0px;
+    width: 100px;
+    height: 65px;
+    display: flex;
+    position: relative;
+   }
+   .menu-direita ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+   }
+
+    .menu-direita a {
+        color:aliceblue;
+        text-decoration: none;
+        font-size: 18px;
+        padding: 8px;
+    }
+   a:hover{
+    color: blue;
 }
 main{
     padding: 20px;
@@ -23,4 +53,31 @@ main{
 .bloco img,p{
     display: 10px auto;
     padding: 10px;
+}
+.bloco-inicio h2{
+    font-size: 80px;
+    color: aliceblue;
+    animation: slideInUp
+button {
+   background-color: black;
+   color: white;
+   border: none;
+   border-radius: 5px;
+   padding: 10px 15px;
+   cursor: pointer;
+   font-size: 16px;
+}
+
+.inicio {
+    margin: 0px;
+    height: 600px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: linear-gradient (45deg, rgb(0, 153, 255);
+    background-size:100% 100%;
+    animation: gradientAnimation 25s ease infinite;
+    overflow: hidden;
+    text-align: center;
 }
